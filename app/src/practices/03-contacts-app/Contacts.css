@@ -1,0 +1,71 @@
+.contacts-container {
+    width: 500px;
+    margin: 40px auto;
+    background-color: #91AE6E;
+    padding: 20px ;
+    border-radius: 8px;
+}
+.contacts-container .contacts-title {
+    text-align: center;
+    color: #fff;
+    padding: 20px 0;
+}
+.contacts-container .add-contact-form{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px ;
+}
+.contacts-container .add-contact-form input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+}
+.contacts-container .add-contact-form input:focus {
+    outline: none;
+    box-shadow: 0 0 5px #88c044;
+}
+.contacts-container .add-contact-form button {
+    padding: 10px;
+    background-color: #D96868;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #fff;
+}
+.contacts-container .add-contact-form button:hover {
+    background-color: #c0392b;
+}
+.contacts-container .contacts-list {
+    list-style: none;
+    padding: 0 ;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 8px;
+}
+.contacts-container .contacts-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    border-radius: 8px;
+}
+.contacts-container .contacts-list li:last-child {
+    border-bottom: none;
+}
+
+.contact-item .delete-button {
+    background-color: #e74c3c;
+    border: none;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.contact-item .delete-button:hover {
+    background-color: #c0392b;
+}

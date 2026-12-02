@@ -1,0 +1,46 @@
+.user-card-container {
+    background-color: #CC3A63;
+    height: 100vh;
+}
+.user-card-container .user-card h1 {
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.user-card .user {
+    background-color: #F9F0E0;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    line-height: 1.5;
+}
+.user-card .user .online {
+    color: #689D4B;
+    font-weight: bold;
+}
+.user-card .user .online::before {
+    content: '● ';
+    color: #689D4B;
+}
+.user-card .user .offline {
+    color: #D9534F;
+    font-weight: bold;
+}
+.user-card .user .offline::before {
+    content: '● ';
+    color: #D9534F;
+}
+.user-card .user .name {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.user-card .user .unread {
+    color: #02a2ca;
+    font-weight: bold;
+    
+}
